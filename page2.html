@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+
+<html>
+<head>
+	<meta charset= "utf-8">
+	<title>Le cocon voyageur</title>
+	<link rel="stylesheet" href="page2.css">
+</head>
+<body>
+
+	<header> 
+		<h1>Réservation</h1>
+		<p>Choisissez votre voyage, guide et date pour passer votre réservation.</p>
+	</header>
+	
+<nav>
+    <a href="index.html">Accueil</a>
+	<a href="page2.html">Réservation</a>
+	<a href="page3.html" class="active">à propos de nous</a>
+</nav>
+
+<a href="voyage.html">
+   <img src="logo.png" class="float" alt ="logo">
+</a>
+	
+<main>
+
+		<h2 class="titre-section">Nos guides et pilotes</h2>
+
+		<ul class="equipe">
+			<li>
+				<img src="guide.jpg" alt="Guide">
+				<div class="info-personne">
+					<strong>Jules Durant</strong><br>Guide
+				</div>
+			</li>
+
+			<li>
+				<img src="pilote.jpg" alt="Pilote">
+				<div class="info-personne">
+					<strong>Charlotte Navet</strong><br>Pilote
+				</div>
+			</li>
+
+			<li>
+				<img src="accomp.jpg" alt="Accompagnateur">
+				<div class="info-personne">
+					<strong>Luc Bob</strong><br>Accompagnateur
+				</div>
+			</li>
+		</ul>
+
+
+
+    <section>
+        <h2 class="titre-formulaire">Formulaire de réservation</h2>
+        <form>
+
+            <label for="voyage">Choisissez un voyage :</label>
+            <select id="voyage" name="voyage" required>
+                <option value="">-- Sélectionnez un voyage --</option>
+                <option value="Europe">Voyage en Europe</option>
+                <option value="Afrique">Voyage en Afrique</option>
+                <option value="Asie">Voyage en Asie</option>
+                <option value="Amerique">Voyage en Amérique</option>
+            </select>
+
+            <label for="guide">Choisissez votre guide :</label>
+            <select id="guide" name="guide" required>
+                <option value="">-- Sélectionnez un guide --</option>
+                <option value="Emile Dupont">Emile Dupont</option>
+                <option value="Charlotte Navet">Charlotte Navet</option>
+                <option value="Ambre Partel">Ambre Partel</option>
+            </select>
+
+            <label for="date">Date de votre départ :</label>
+            <input type="date" id="date" name="date" required>
+
+            <label for="email">Votre e-mail :</label>
+            <input type="email" id="email" name="email" required>
+
+            <label for="infos">Informations supplémentaires :</label>
+            <textarea id="infos" name="infos" ></textarea>
+
+            <br><br>
+            <button type="submit" >Envoyer</button>
+        </form>
+    </section>
+
+    <section>
+        <h2>Notre emplacement</h2>
+        <p>Adresse : 1 rue des fleurs, 75001 Paris</p>
+
+        <iframe 
+            width="100%" 
+            height="350" 
+            frameborder="0"
+            src="https://www.openstreetmap.org/export/embed.html?bbox=2.336%2C48.859%2C2.338%2C48.861&layer=mapnik&marker=48.860%2C2.337">
+        </iframe>
+    </section>
+
+</main>
+
+<footer>
+Tiffany Ramarohetra
+Weigang Luo
+<img src="logoIUT.jpg" class="image-right" alt ="logo">
+
+</body>
+</html>
